@@ -21,3 +21,6 @@ command substitution
 e.g. pig -p input="$(echo {20160218..20160224} | tr ' ' ,)" -f cart_abandonment.pig
 http://mywiki.wooledge.org/CommandSubstitution
 
+Pig bag to map, kay value pair operation tips
+Transform bag of key-value tuples to map in Apache Pig!!!
+http://stackoverflow.com/questions/17847970/transform-bag-of-key-value-tuples-to-map-in-apache-pig
