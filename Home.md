@@ -13,7 +13,7 @@ grunt> fs -getmerge test/part-* ./output.csv
 pig cheatsheet    
 http://www.cnblogs.com/siwei1988/archive/2012/08/06/2624912.html
 
-pig parameters substitution
+pig parameters substitution    
 http://stackoverflow.com/questions/28657593/parameter-substitution-in-pig    
 http://blogs.msdn.com/b/bigdatasupport/archive/2014/08/12/passing-parameters-to-pig-latin-scripts.aspx    
 
